@@ -1,6 +1,9 @@
+# Original model serialization version reported in the model audit.
+# Other bounds are inherited from the original requirements, not a lockfile.
 pandas>=2.0
 numpy>=1.24
-scikit-learn>=1.3
+scikit-learn==1.5.1
 joblib>=1.3
 matplotlib>=3.7
-xgboost>=2.0   # optional; scripts skip gracefully if absent
+# Optional for exploratory scripts only:
+# xgboost>=2.0
