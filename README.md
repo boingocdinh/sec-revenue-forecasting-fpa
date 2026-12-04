@@ -1,4 +1,4 @@
-# Next-Quarter Revenue Forecasting for U.S. Public Companies
+# Forecasting Next-Quarter Revenue for U.S. Public Companies Using SEC Filings and Random Forest Models
 
 Independent master’s research project | University of Massachusetts Dartmouth | August 2026
 
